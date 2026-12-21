@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>hookbench — Viral Short-Video 0-3s Hook &amp; Pacing Benchmarker CLI + MCP</title>
+  <meta name="description" content="Open-source FFmpeg CLI, Agent Skill, and stdio MCP server that dissects 0-3s short-video hooks, cut pacing, and generates 8-method remix blueprints locally.">
+  <style>
+    :root { --bg:#0b0e14; --card:#131924; --border:#232d40; --text:#eef2ff; --muted:#9aa7bd; --accent:#f59e0b; --blue:#4f8cff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:980px; margin:0 auto; padding:48px 20px 80px; }
+    .badge { display:inline-block; background:#451a03; color:#fcd34d; border:1px solid #92400e; padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; }
+    h1 { font-size:clamp(2rem,5vw,3.1rem); line-height:1.12; margin:16px 0 14px; letter-spacing:-0.02em; }
+    .lead { font-size:1.12rem; color:var(--muted); max-width:740px; }
+    .cmd { background:#06080d; border:1px solid var(--border); border-radius:10px; padding:14px 18px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px; color:#fcd34d; overflow-x:auto; margin:24px 0; }
+    .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 36px; }
+    .btn { display:inline-block; padding:12px 20px; border-radius:10px; font-weight:600; text-decoration:none; font-size:15px; }
+    .btn-primary { background:var(--blue); color:#fff; }
+    .btn-amber { background:var(--accent); color:#1c1917; }
+    .btn-ghost { border:1px solid var(--border); color:var(--text); background:var(--card); }
+    .demo img { width:100%; border-radius:12px; border:1px solid var(--border); display:block; margin:18px 0 36px; }
+    .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:24px; }
+    .plan { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; display:flex; flex-direction:column; }
+    .plan.featured { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+    .price { font-size:2.1rem; font-weight:800; margin:8px 0 4px; }
+    .sub { color:var(--muted); font-size:0.9rem; margin-bottom:16px; }
+    ul { padding-left:18px; margin:0 0 22px; color:#d5ddf0; font-size:0.95rem; }
+    li { margin-bottom:8px; }
+    .plan .btn { margin-top:auto; text-align:center; }
+    footer { margin-top:64px; padding-top:24px; border-top:1px solid var(--border); color:var(--muted); font-size:0.9rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    a { color:#93c5fd; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">MIT Open Source &middot; FFmpeg CLI + Agent Skill + MCP</span>
+    <h1>Dissect 0–3s viral hooks before you render a single clip.</h1>
+    <p class="lead">
+      Extract 0–3 second visual hook strips, measure cut pacing, run the Lead-Swap Test, and generate 8-method original remix plans — 100% locally for AI video agents and creators.
+    </p>
+    <div class="cmd">npx skills add chaladshop/hookbench &nbsp;&nbsp;# or: pip install git+https://github.com/chaladshop/hookbench.git</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/chaladshop/hookbench">Star on GitHub</a>
+      <a class="btn btn-ghost" href="#pricing">View Pricing</a>
+      <a class="btn btn-ghost" href="https://chaladshop.github.io/reelpack/">Pair with reelpack</a>
+    </div>
+
+    <section class="demo">
+      <h2>0–3s Visual Hook Strip Output</h2>
+      <img src="https://raw.githubusercontent.com/chaladshop/hookbench/main/assets/hook_0_3s_demo.jpg" alt="hookbench 0-3s visual hook strip">
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, open-core pricing</h2>
+      <div class="pricing">
+        <div class="plan">
+          <h3>Free Self-Hosted</h3>
+          <div class="price">$0</div>
+          <div class="sub">MIT License &middot; Forever</div>
+          <ul>
+            <li>Full CLI: analyze, compare, remix-plan</li>
+            <li>Built-in stdio MCP server</li>
+            <li>Claude Code, Cursor, Hermes, Gemini &amp; OpenClaw skill</li>
+            <li>100% local on FFmpeg &middot; zero telemetry</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://github.com/chaladshop/hookbench">Install from GitHub</a>
+        </div>
+        <div class="plan">
+          <h3>Viral Hook Pack</h3>
+          <div class="price">$19</div>
+          <div class="sub">One-time &middot; Lifetime updates</div>
+          <ul>
+            <li>50 proven 0–3s hook frameworks &amp; templates</li>
+            <li>Batch channel comparison &amp; n8n analysis workflow</li>
+            <li>Lead-Swap &amp; 8-method remix prompt library</li>
+            <li>Priority GitHub issue support</li>
+          </ul>
+          <a class="btn btn-primary" href="https://buy.stripe.com/7sYaEW56ZeykeuS4yccjS04" target="_blank" rel="noopener">Buy Hook Pack — $19</a>
+        </div>
+        <div class="plan featured">
+          <h3>All-Access Suite Bundle</h3>
+          <div class="price">$39</div>
+          <div class="sub">Best Value &middot; All 3 Chaladshop Pro Packs</div>
+          <ul>
+            <li>hookbench Viral Hook Pack ($19)</li>
+            <li>reelpack Pro Creator Pack ($19)</li>
+            <li>llm-budget-guard Pro Router Pack ($19)</li>
+            <li>All future Pro Packs + lifetime updates</li>
+          </ul>
+          <a class="btn btn-amber" href="https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02" target="_blank" rel="noopener">Get All-Access Bundle — $39</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>hookbench &middot; MIT License &middot; Part of the Chaladshop AI Agent Suite</span>
+      <span><a href="https://github.com/chaladshop/hookbench">GitHub</a> &middot; <a href="https://chaladshop.github.io/reelpack/">reelpack</a> &middot; <a href="https://chaladshop.github.io/llm-budget-guard/">llm-budget-guard</a></span>
+    </footer>
+  </div>
+</body>
+</html>

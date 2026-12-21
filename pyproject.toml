@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hookbench"
+version = "0.1.0"
+description = "Local-first viral short-video 0-3s hook & pacing benchmarker CLI, Agent Skill, and stdio MCP server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["video", "reels", "tiktok", "shorts", "ffmpeg", "hooks", "agent-skill", "mcp"]
+
+[project.scripts]
+hookbench = "hookbench:main"
+
+[project.urls]
+Homepage = "https://chaladshop.github.io/hookbench/"
+Repository = "https://github.com/chaladshop/hookbench"
+
+[tool.setuptools]
+py-modules = ["hookbench"]

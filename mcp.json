@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hookbench": {"command": "python3", "args": ["hookbench.py", "mcp"], "env": {}}
+  }
+}
