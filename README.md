@@ -1,5 +1,15 @@
 # hookbench
 
+
+## 30-Second Live Demo
+
+[![hookbench 30s Demo](https://www.chaladshop.store/demos/media/demo-storefront-hero.gif)](https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4)
+
+- **Watch HD MP4 (1280x720):** https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4
+- **Live Endpoint / Catalog:** https://www.chaladshop.store/mcp/hookbench
+- **Optional Pro Pack ($39 Bundle, use `LAUNCH20` for 20% off):** https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02
+- **US Sales & Technical Concierge (SMS/Call):** `+1 (915) 335-7114` (Text `DEMO` or `LAUNCH20`)
+
 **Local-first Viral Short-Video 0–3s Hook & Pacing Benchmarker CLI, Agent Skill & stdio MCP Server.**
 
 Dissect *why* Reels, TikToks, and YouTube Shorts stop the scroll — 100% locally on Python 3.9+ and FFmpeg. Zero uploads, zero API keys, zero per-analysis credits.
